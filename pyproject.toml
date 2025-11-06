@@ -1,0 +1,8 @@
+[project]
+name = "python-vscode"
+version = "0.1.0"
+description = "Figuring out how to setup a decent project"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+pythonpath = "src"
