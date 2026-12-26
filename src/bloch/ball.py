@@ -7,7 +7,7 @@ import numpy as np
 # Vector
 
 class BlochState():
-    def __init__(self: BlochState, data: np.ndarray):
+    def __init__(self, data: np.ndarray):
         self.density = data
         
     @classmethod
